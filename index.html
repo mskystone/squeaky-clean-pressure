@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Squeaky Clean Pressure Washing - Savannah, GA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;700&family=Barlow:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Barlow', sans-serif;
+            color: #f5f5f5;
+            line-height: 1.6;
+            background-color: #0a1428;
+        }
+
+        .demo-banner {
+            background-color: #ff6b35;
+            color: white;
+            text-align: center;
+            padding: 12px 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .demo-banner a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        header {
+            background: #0f1f33;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+            border-bottom: 3px solid #00aaff;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            color: #00aaff;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: #00aaff;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #00e5ff;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0f1f33 0%, #051b2e 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 56px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .blue-badge {
+            display: inline-block;
+            background-color: rgba(0, 170, 255, 0.2);
+            color: #00aaff;
+            padding: 10px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            border: 2px solid #00aaff;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            background-color: #00aaff;
+            color: #0f1f33;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            font-family: 'Barlow Condensed', sans-serif;
+        }
+
+        .cta-button:hover {
+            background-color: #00e5ff;
+        }
+
+        .trust-bar {
+            background-color: #0f1f33;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 1px solid #1a2e42;
+        }
+
+        .trust-bar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .trust-item {
+            font-size: 14px;
+            font-weight: 700;
+            color: #00aaff;
+        }
+
+        .trust-item-label {
+            display: block;
+            color: #aaa;
+            font-size: 12px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 8px;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #00aaff;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #0f1f33;
+            padding: 30px;
+            border-radius: 4px;
+            border: 2px solid #1a2e42;
+            border-top: 3px solid #00aaff;
+            box-shadow: 0 4px 12px rgba(0, 170, 255, 0.1);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-top: 3px solid #00e5ff;
+        }
+
+        .service-card h3 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #00aaff;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .service-card p {
+            font-size: 14px;
+            color: #bbb;
+            line-height: 1.7;
+        }
+
+        .results-section {
+            background: #0f1f33;
+            padding: 60px 20px;
+            border-top: 2px solid #00aaff;
+            border-bottom: 2px solid #00aaff;
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .result-item {
+            text-align: center;
+        }
+
+        .result-item h3 {
+            font-family: 'Barlow Condensed', sans-serif;
+            font-size: 22px;
+            color: #00aaff;
+            margin-bottom: 12px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .result-item p {
+            color: #bbb;
+            font-size: 14px;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #0f1f33 0%, #051b2e 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: #00aaff;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .contact-item a {
+            color: #00aaff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #020812;
+            color: #666;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 12px;
+            border-top: 1px solid #1a2e42;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .trust-bar-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+
+            .services-grid, .results-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-banner">
+        💧 WEBSITE PREVIEW — Claim your site for $149 | Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a>
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">SQUEAKY CLEAN</div>
+            <nav>
+                <a href="#services">Services</a>
+                <a href="#results">Results</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>WE MAKE SAVANNAH SQUEAKY CLEAN</h1>
+            <div class="blue-badge">Savannah, GA — Licensed & Insured</div>
+            <p>Professional pressure washing for residential and commercial properties</p>
+            <button class="cta-button">Get a Free Quote</button>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="trust-bar-container">
+            <div class="trust-item">
+                5★ Yelp Rated
+                <span class="trust-item-label">Top Reviews</span>
+            </div>
+            <div class="trust-item">
+                Same-Day Available
+                <span class="trust-item-label">Quick Service</span>
+            </div>
+            <div class="trust-item">
+                Local
+                <span class="trust-item-label">Savannah Based</span>
+            </div>
+            <div class="trust-item">
+                Fair Pricing
+                <span class="trust-item-label">No Hidden Costs</span>
+            </div>
+        </div>
+    </div>
+
+    <section id="services">
+        <h2>Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>House Washing</h3>
+                <p>Gentle yet effective cleaning for your home's exterior and siding</p>
+            </div>
+            <div class="service-card">
+                <h3>Driveway & Concrete</h3>
+                <p>Remove stains, algae, and dirt from driveways and concrete surfaces</p>
+            </div>
+            <div class="service-card">
+                <h3>Deck & Fence</h3>
+                <p>Restore the beauty of wooden and composite outdoor structures</p>
+            </div>
+            <div class="service-card">
+                <h3>Commercial</h3>
+                <p>Professional cleaning for businesses and commercial properties</p>
+            </div>
+            <div class="service-card">
+                <h3>Roof Cleaning</h3>
+                <p>Safe roof cleaning to remove algae, moss, and debris</p>
+            </div>
+            <div class="service-card">
+                <h3>Gutters & Soffits</h3>
+                <p>Clean gutters and soffits for proper drainage and appearance</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="results-section" id="results">
+        <h2>Why Choose Squeaky Clean?</h2>
+        <div class="results-grid">
+            <div class="result-item">
+                <h3>No Damage</h3>
+                <p>Industry-standard pressure settings protect your property</p>
+            </div>
+            <div class="result-item">
+                <h3>Fast Turnaround</h3>
+                <p>Most jobs completed in a single day</p>
+            </div>
+            <div class="result-item">
+                <h3>Honest Pricing</h3>
+                <p>Clear quotes with no surprises or hidden fees</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2>Ready to Get Clean?</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <strong>Email:</strong> <a href="mailto:nickmarks912@gmail.com">nickmarks912@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <strong>Service Area:</strong> Savannah, GA & Surrounding
+            </div>
+            <div class="contact-item" style="margin-top: 30px;">
+                <button class="cta-button">Schedule Your Service</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Squeaky Clean Pressure Washing. All rights reserved.</p>
+    </footer>
+</body>
+</html>
